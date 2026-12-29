@@ -11,40 +11,41 @@
                     <control type="toggle"/>
                 </setting>
                 
+                <!-- Keep language option labels localized; related: language catalogs, tests/test_regressions.py. -->
                 <setting id="target_language" type="string" label="30202">
                     <level>0</level>
                     <default>sv</default>
                     <constraints>
                         <options>
-                            <option label="Svenska">sv</option>
-                            <option label="English">en</option>
-                            <option label="Norsk">no</option>
-                            <option label="Dansk">da</option>
-                            <option label="Suomi">fi</option>
-                            <option label="Deutsch">de</option>
-                            <option label="Français">fr</option>
-                            <option label="Español">es</option>
-                            <option label="Italiano">it</option>
-                            <option label="Português">pt</option>
-                            <option label="Polski">pl</option>
-                            <option label="Nederlands">nl</option>
-                            <option label="Русский">ru</option>
-                            <option label="Українська">uk</option>
-                            <option label="日本語">ja</option>
-                            <option label="中文 (简体)">zh</option>
-                            <option label="中文 (繁體)">zh-TW</option>
-                            <option label="한국어">ko</option>
-                            <option label="العربية">ar</option>
-                            <option label="Türkçe">tr</option>
-                            <option label="हिन्दी">hi</option>
-                            <option label="ไทย">th</option>
-                            <option label="Tiếng Việt">vi</option>
-                            <option label="Bahasa Indonesia">id</option>
-                            <option label="Ελληνικά">el</option>
-                            <option label="Čeština">cs</option>
-                            <option label="Română">ro</option>
-                            <option label="Magyar">hu</option>
-                            <option label="עברית">he</option>
+                            <option label="30211">sv</option>
+                            <option label="30212">en</option>
+                            <option label="30213">no</option>
+                            <option label="30214">da</option>
+                            <option label="30215">fi</option>
+                            <option label="30216">de</option>
+                            <option label="30217">fr</option>
+                            <option label="30218">es</option>
+                            <option label="30219">it</option>
+                            <option label="30220">pt</option>
+                            <option label="30221">pl</option>
+                            <option label="30222">nl</option>
+                            <option label="30223">ru</option>
+                            <option label="30224">uk</option>
+                            <option label="30225">ja</option>
+                            <option label="30226">zh</option>
+                            <option label="30227">zh-TW</option>
+                            <option label="30228">ko</option>
+                            <option label="30229">ar</option>
+                            <option label="30230">tr</option>
+                            <option label="30231">hi</option>
+                            <option label="30232">th</option>
+                            <option label="30233">vi</option>
+                            <option label="30234">id</option>
+                            <option label="30235">el</option>
+                            <option label="30236">cs</option>
+                            <option label="30237">ro</option>
+                            <option label="30238">hu</option>
+                            <option label="30239">he</option>
                             <option label="30205">custom</option>
                         </options>
                     </constraints>
@@ -247,6 +248,7 @@
                     </dependencies>
                 </setting>
 
+                <!-- Add Korea Central to Azure regions; related: service.py, lib/translators.py. -->
                 <setting id="microsoft_region" type="string" label="30342">
                     <level>1</level>
                     <default>westeurope</default>
@@ -256,6 +258,7 @@
                             <option label="North Europe">northeurope</option>
                             <option label="East US">eastus</option>
                             <option label="Southeast Asia">southeastasia</option>
+                            <option label="Korea Central">koreacentral</option>
                         </options>
                     </constraints>
                     <control type="list" format="string"/>
@@ -267,20 +270,21 @@
 
             <!-- ========== ADVANCED (Level 2) ========== -->
             <group id="advanced" label="30600">
+                <!-- Keep language option labels localized; related: language catalogs, tests/test_regressions.py. -->
                 <setting id="source_language" type="string" label="30203">
                     <level>2</level>
                     <default>auto</default>
                     <constraints>
                         <options>
-                            <option label="Auto-detect">auto</option>
-                            <option label="English">en</option>
-                            <option label="Japanese">ja</option>
-                            <option label="Chinese">zh</option>
-                            <option label="Korean">ko</option>
-                            <option label="German">de</option>
-                            <option label="French">fr</option>
-                            <option label="Spanish">es</option>
-                            <option label="Russian">ru</option>
+                            <option label="30240">auto</option>
+                            <option label="30212">en</option>
+                            <option label="30241">ja</option>
+                            <option label="30242">zh</option>
+                            <option label="30243">ko</option>
+                            <option label="30244">de</option>
+                            <option label="30245">fr</option>
+                            <option label="30246">es</option>
+                            <option label="30247">ru</option>
                             <option label="30205">custom</option>
                         </options>
                     </constraints>

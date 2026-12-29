@@ -103,6 +103,155 @@ msgctxt "#30210"
 msgid "Check the custom language code or name in settings"
 msgstr ""
 
+#. Language option labels use consistent IDs; related: resources/settings.xml.
+msgctxt "#30211"
+msgid "Svenska"
+msgstr ""
+
+msgctxt "#30212"
+msgid "English"
+msgstr ""
+
+msgctxt "#30213"
+msgid "Norsk"
+msgstr ""
+
+msgctxt "#30214"
+msgid "Dansk"
+msgstr ""
+
+msgctxt "#30215"
+msgid "Suomi"
+msgstr ""
+
+msgctxt "#30216"
+msgid "Deutsch"
+msgstr ""
+
+msgctxt "#30217"
+msgid "Français"
+msgstr ""
+
+msgctxt "#30218"
+msgid "Español"
+msgstr ""
+
+msgctxt "#30219"
+msgid "Italiano"
+msgstr ""
+
+msgctxt "#30220"
+msgid "Português"
+msgstr ""
+
+msgctxt "#30221"
+msgid "Polski"
+msgstr ""
+
+msgctxt "#30222"
+msgid "Nederlands"
+msgstr ""
+
+msgctxt "#30223"
+msgid "Русский"
+msgstr ""
+
+msgctxt "#30224"
+msgid "Українська"
+msgstr ""
+
+msgctxt "#30225"
+msgid "日本語"
+msgstr ""
+
+msgctxt "#30226"
+msgid "中文 (简体)"
+msgstr ""
+
+msgctxt "#30227"
+msgid "中文 (繁體)"
+msgstr ""
+
+msgctxt "#30228"
+msgid "한국어"
+msgstr ""
+
+msgctxt "#30229"
+msgid "العربية"
+msgstr ""
+
+msgctxt "#30230"
+msgid "Türkçe"
+msgstr ""
+
+msgctxt "#30231"
+msgid "हिन्दी"
+msgstr ""
+
+msgctxt "#30232"
+msgid "ไทย"
+msgstr ""
+
+msgctxt "#30233"
+msgid "Tiếng Việt"
+msgstr ""
+
+msgctxt "#30234"
+msgid "Bahasa Indonesia"
+msgstr ""
+
+msgctxt "#30235"
+msgid "Ελληνικά"
+msgstr ""
+
+msgctxt "#30236"
+msgid "Čeština"
+msgstr ""
+
+msgctxt "#30237"
+msgid "Română"
+msgstr ""
+
+msgctxt "#30238"
+msgid "Magyar"
+msgstr ""
+
+msgctxt "#30239"
+msgid "עברית"
+msgstr ""
+
+msgctxt "#30240"
+msgid "Auto-detect"
+msgstr ""
+
+msgctxt "#30241"
+msgid "Japanese"
+msgstr ""
+
+msgctxt "#30242"
+msgid "Chinese"
+msgstr ""
+
+msgctxt "#30243"
+msgid "Korean"
+msgstr ""
+
+msgctxt "#30244"
+msgid "German"
+msgstr ""
+
+msgctxt "#30245"
+msgid "French"
+msgstr ""
+
+msgctxt "#30246"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "#30247"
+msgid "Russian"
+msgstr ""
+
 msgctxt "#30250"
 msgid "Profiles"
 msgstr ""
