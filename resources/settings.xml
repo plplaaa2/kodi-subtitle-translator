@@ -247,6 +247,7 @@
                     </dependencies>
                 </setting>
 
+                <!-- Add Korea Central to Azure regions; related: service.py, lib/translators.py. -->
                 <setting id="microsoft_region" type="string" label="30342">
                     <level>1</level>
                     <default>westeurope</default>
@@ -256,6 +257,7 @@
                             <option label="North Europe">northeurope</option>
                             <option label="East US">eastus</option>
                             <option label="Southeast Asia">southeastasia</option>
+                            <option label="Korea Central">koreacentral</option>
                         </options>
                     </constraints>
                     <control type="list" format="string"/>
