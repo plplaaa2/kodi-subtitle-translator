@@ -342,6 +342,30 @@ class DiagnosticsTests(unittest.TestCase):
 
 
 class SettingsAndCacheTests(unittest.TestCase):
+    # Guard Kodi's translatable option selection; related: resources/settings.xml and language catalogs.
+    def test_language_options_remain_visible_in_kodi(self):
+        import re
+        import xml.etree.ElementTree as ET
+
+        root = ET.parse('resources/settings.xml').getroot()
+        catalogs = list(Path('resources/language').glob('resource.language.*/strings.po'))
+        self.assertTrue(catalogs)
+        for name, required in (
+                ('target_language', {'sv', 'en', 'ko', 'custom'}),
+                ('source_language', {'auto', 'en', 'ko', 'custom'})):
+            options = root.findall(f".//setting[@id='{name}']/constraints/options/option")
+            # Kodi prioritizes numeric labels, hiding literal labels in a mixed list.
+            localized = [o for o in options if (o.get('label') or '').isdigit()]
+            visible = localized or options
+            self.assertEqual(len(visible), len(options), name)
+            self.assertTrue(required.issubset({o.text for o in visible}), name)
+            self.assertEqual(len({o.text for o in options}), len(options), name)
+            for catalog in catalogs:
+                ids = re.findall(r'^msgctxt "#(\d+)"$', catalog.read_text(encoding='utf-8'), re.M)
+                self.assertEqual(len(ids), len(set(ids)), str(catalog))
+                for option in localized:
+                    self.assertIn(option.get('label'), ids, str(catalog))
+
     def test_input_encoding_honors_bom_and_selected_encoding(self):
         with patch.object(service, 'get_setting', return_value='utf-8'):
             self.assertEqual(service.SubtitleTranslatorPlayer._decode_subtitle('Hej åäö'.encode('utf-16')), 'Hej åäö')
